@@ -1,0 +1,17 @@
+participant_id,condition,condition_order,block,task_num,task_type,target_slide,start_slide,start_time,end_time,duration_ms,success,num_inputs,num_correct,num_wrong,slides_visited
+4,gesture,1,practice,1,navigate,3,1,2026-12-14T20:48:58.051,,4312,1,2,2,0,1;2;3
+4,gesture,1,practice,2,navigate,7,3,2026-12-14T20:49:09.530,,5672,1,4,4,0,3;4;5;6;7
+4,gesture,1,test,1,navigate,4,1,2026-12-14T20:50:04.064,,3858,1,3,3,0,1;2;3;4
+4,gesture,1,test,2,navigate,8,4,2026-12-14T20:50:21.030,,8359,1,6,5,1,4;5;6;7;8
+4,gesture,1,test,3,pause,0,8,2026-12-14T20:50:28.197,,2061,1,2,1,1,8;7
+4,gesture,1,test,4,navigate,2,7,2026-12-14T20:50:40.275,,6375,1,5,5,0,7;6;5;4;3;2
+4,gesture,1,test,5,navigate,9,2,2026-12-14T20:50:58.793,,12484,1,7,7,0,2;3;4;5;6;7;8;9
+4,gesture,1,test,6,pause,0,9,2026-12-14T20:51:06.076,,2202,1,1,1,0,9
+4,keyboard,2,practice,1,navigate,3,1,2026-12-14T20:51:17.774,,1014,1,2,2,0,1;2;3
+4,keyboard,2,practice,2,navigate,7,3,2026-12-14T20:51:22.343,,1125,1,4,4,0,3;4;5;6;7
+4,keyboard,2,test,1,navigate,4,1,2026-12-14T20:51:28.749,,891,1,3,3,0,1;2;3;4
+4,keyboard,2,test,2,navigate,8,4,2026-12-14T20:51:35.593,,890,1,4,4,0,4;5;6;7;8
+4,keyboard,2,test,3,pause,0,8,2026-12-14T20:51:39.766,,577,1,1,1,0,8
+4,keyboard,2,test,4,navigate,2,8,2026-12-14T20:51:46.478,,1375,1,6,6,0,8;7;6;5;4;3;2
+4,keyboard,2,test,5,navigate,9,2,2026-12-14T20:51:54.734,,2500,1,7,7,0,2;3;4;5;6;7;8;9
+4,keyboard,2,test,6,pause,0,9,2026-12-14T20:51:59.603,,343,1,1,1,0,9

@@ -5,7 +5,7 @@
     "swipe_right":   { "type": "key",   "value": "right" },
     "swipe_left":    { "type": "key",   "value": "left"  },
     "pinch":         { "type": "key",   "value": "f5"    },
-    "open_palm":     { "type": "key",   "value": "escape"},
+    "open_palm":     { "type": "key",   "value": "b"     },
     "fist":          { "type": "hotkey","value": ["win", "shift", "s"] },
     "thumbs_up":     { "type": "key",   "value": "volumeup"   },
     "thumbs_down":   { "type": "key",   "value": "volumedown" }
@@ -14,7 +14,7 @@
     "swipe_right":   "→ NEXT SLIDE",
     "swipe_left":    "← PREV SLIDE",
     "pinch":         "▶ START SLIDESHOW",
-    "open_palm":     "■ END SLIDESHOW",
+    "open_palm":     "⏸ PAUSE",
     "fist":          "📸 SCREENSHOT",
     "thumbs_up":     "🔊 VOL UP",
     "thumbs_down":   "🔉 VOL DOWN"

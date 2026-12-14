@@ -1,0 +1,86 @@
+====================================================================
+         INFORMED CONSENT FORM — HCI Research Study
+====================================================================
+
+Study Title:
+  Evaluating Touchless Hand Gesture Interaction for
+  Presentation Control Using MediaPipe
+
+Researcher: [Your Name]
+Institution: [Your University / Department]
+Date: _______________
+
+--------------------------------------------------------------------
+PURPOSE
+--------------------------------------------------------------------
+This study evaluates a touchless hand gesture system for controlling
+presentations, comparing it with traditional keyboard input. Your
+participation will help us understand usability differences between
+the two interaction methods.
+
+--------------------------------------------------------------------
+WHAT YOU WILL DO
+--------------------------------------------------------------------
+1. Complete a series of simple presentation navigation tasks
+   (go to a specific slide, pause the presentation) using:
+   - Hand gestures detected by a webcam
+   - Keyboard arrow keys
+2. Fill out two short questionnaires after each condition
+   (SUS and NASA-TLX, about 3 minutes each).
+3. Answer 3-4 brief interview questions (about 2 minutes).
+
+Total estimated time: 10-15 minutes.
+
+--------------------------------------------------------------------
+DATA COLLECTED
+--------------------------------------------------------------------
+- Task completion times and error counts (logged automatically)
+- Questionnaire responses
+- Brief interview notes
+- NO video or images of you are recorded or stored
+- The webcam is used ONLY for real-time hand tracking and is
+  NOT recorded
+
+--------------------------------------------------------------------
+RISKS AND BENEFITS
+--------------------------------------------------------------------
+Risks:  Minimal. You may experience slight hand fatigue from
+        performing gestures. You may stop at any time.
+Benefits: No direct benefit. Your participation contributes to
+          HCI research on gesture-based interaction.
+
+--------------------------------------------------------------------
+CONFIDENTIALITY
+--------------------------------------------------------------------
+- Your data will be identified only by a participant number
+- No personally identifiable information will be collected
+- Results will be reported only in aggregate
+- Raw data files will be stored securely and deleted after
+  the study is graded
+
+--------------------------------------------------------------------
+VOLUNTARY PARTICIPATION
+--------------------------------------------------------------------
+Your participation is entirely voluntary. You may withdraw at
+any time without penalty. If you withdraw, your data will be
+deleted.
+
+--------------------------------------------------------------------
+CONSENT
+--------------------------------------------------------------------
+By signing below, you confirm that:
+  [ ] You have read and understood this form
+  [ ] You are 18 years of age or older
+  [ ] You voluntarily agree to participate
+  [ ] You understand you may withdraw at any time
+
+Participant Signature: ____________________________
+
+Printed Name:          ____________________________
+
+Date:                  ____________________________
+
+
+Researcher Signature:  ____________________________
+
+====================================================================

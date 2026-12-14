@@ -1,0 +1,64 @@
+====================================================================
+     NASA TASK LOAD INDEX (NASA-TLX) — Hart & Staveland, 1988
+====================================================================
+
+Participant ID: _____     Condition:  [ ] Gesture   [ ] Keyboard
+
+Rate each dimension from 1 (Very Low) to 21 (Very High).
+Mark an X on the scale for each.
+
+--------------------------------------------------------------------
+
+1. MENTAL DEMAND — How mentally demanding was the task?
+
+   Very Low                                           Very High
+   1---2---3---4---5---6---7---8---9--10--11--12--13--14--15--16--17--18--19--20--21
+
+   Your rating: _____
+
+2. PHYSICAL DEMAND — How physically demanding was the task?
+
+   Very Low                                           Very High
+   1---2---3---4---5---6---7---8---9--10--11--12--13--14--15--16--17--18--19--20--21
+
+   Your rating: _____
+
+3. TEMPORAL DEMAND — How hurried or rushed was the pace?
+
+   Very Low                                           Very High
+   1---2---3---4---5---6---7---8---9--10--11--12--13--14--15--16--17--18--19--20--21
+
+   Your rating: _____
+
+4. PERFORMANCE — How successful were you in accomplishing
+   the task? (1 = Perfect, 21 = Failure)
+
+   Perfect                                             Failure
+   1---2---3---4---5---6---7---8---9--10--11--12--13--14--15--16--17--18--19--20--21
+
+   Your rating: _____
+
+5. EFFORT — How hard did you have to work to accomplish
+   your level of performance?
+
+   Very Low                                           Very High
+   1---2---3---4---5---6---7---8---9--10--11--12--13--14--15--16--17--18--19--20--21
+
+   Your rating: _____
+
+6. FRUSTRATION — How insecure, discouraged, irritated,
+   stressed, and annoyed were you?
+
+   Very Low                                           Very High
+   1---2---3---4---5---6---7---8---9--10--11--12--13--14--15--16--17--18--19--20--21
+
+   Your rating: _____
+
+
+--------------------------------------------------------------------
+NASA-TLX SCORING (for researcher use):
+  Raw TLX = mean of all 6 ratings
+  Each dimension scored individually (1-21 scale, /21 * 100 for %)
+  Lower scores = lower workload (except Performance which is
+  inverted: lower = better performance)
+====================================================================

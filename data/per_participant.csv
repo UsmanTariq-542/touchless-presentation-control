@@ -1,0 +1,11 @@
+participant_id,condition,mean_duration_ms,sd_duration_ms,success_rate,error_rate,total_inputs,total_errors,n_tasks
+1,gesture,9655,7178,1.00,0.077,26,2,6
+1,keyboard,3286,4829,1.00,0.000,22,0,6
+2,gesture,7071,4192,1.00,0.000,22,0,6
+2,keyboard,1562,967,1.00,0.000,22,0,6
+3,gesture,9856,9034,1.00,0.042,24,1,6
+3,keyboard,1200,1082,1.00,0.071,28,2,6
+4,gesture,5889,4054,1.00,0.083,24,2,6
+4,keyboard,1096,770,1.00,0.000,22,0,6
+5,gesture,6689,4296,1.00,0.042,24,1,6
+5,keyboard,1736,1341,1.00,0.071,28,2,6

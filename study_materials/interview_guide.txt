@@ -1,0 +1,52 @@
+====================================================================
+     POST-STUDY INTERVIEW GUIDE (2-3 minutes)
+====================================================================
+
+Participant ID: _____     Date: _______________
+
+Ask these questions after BOTH conditions are complete.
+Take brief notes on responses.
+
+--------------------------------------------------------------------
+
+1. Which method did you prefer — gesture or keyboard — and why?
+
+   Notes:
+
+
+
+
+2. Were there any gestures that felt difficult or unreliable?
+   Which ones?
+
+   Notes:
+
+
+
+
+3. How quickly did you feel comfortable with the gesture
+   controls? Did it get easier over time?
+
+   Notes:
+
+
+
+
+4. Would you use gesture control for a real presentation?
+   Why or why not?
+
+   Notes:
+
+
+
+
+--------------------------------------------------------------------
+OPTIONAL (if time permits):
+
+5. Any suggestions for improving the gesture system?
+
+   Notes:
+
+
+
+====================================================================

@@ -1,0 +1,11 @@
+participant_id,condition,sus_score,tlx_mental,tlx_physical,tlx_temporal,tlx_performance,tlx_effort,tlx_frustration
+1,gesture,,,,,,,
+1,keyboard,,,,,,,
+2,gesture,,,,,,,
+2,keyboard,,,,,,,
+3,gesture,,,,,,,
+3,keyboard,,,,,,,
+4,gesture,,,,,,,
+4,keyboard,,,,,,,
+5,gesture,,,,,,,
+5,keyboard,,,,,,,
